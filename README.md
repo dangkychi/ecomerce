@@ -1,17 +1,18 @@
 # Thông tin về Tác giả
-Mã sinh viên: 009808
-Họ tên: Biện Công Nhựt Trường
-Mã sinh viên: 010005
-Họ tên: Nguyễn Mạnh Tường
+- Đặng Kỳ Chi
+- Email: dangkychi@gmail.com
 
 # Hướng dẫn cách sử dụng dự án
 ## Step 1: Clone source dự án
 Thực thi câu lệnh sau:
 ```
-git clone https://github.com/heathzero/EcomerceProject
+git clone https://github.com/dangkychi/ecomerce.git
 ```
 
 ## Step 2: Khởi tạo, kết nối database
+- php 7.3 -> 8.0
+- composer install
+
 Hiệu chỉnh file .env
 ```
 DB_CONNECTION=mysql
@@ -30,13 +31,14 @@ php artisan migrate
 ```
 
 ## Step 4: tạo dữ liệu mẫu
-- Thực thi câu lệnh
+- Thực thi câu lệnh tạo dữ liệu mẫu
 ```
 php artisan db:seed
 ```
 
 ## Step 5: tạo domain ảo
-- Tạo domain ảo với <ecomerce.local>
+- tạo domain ảo trỏ tới thẳng thư mục public (vd: http://localhost:82/ - dùng xampp hoặc laragon)
+- khởi chạy theo domain ảo đã setup, generate app_key (nếu web yêu cầu)
 
 ## Step 6: thông tin tài khoản truy cập hệ thống
 Tài khoản Admin:
